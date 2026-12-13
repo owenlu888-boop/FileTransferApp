@@ -4,7 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>呂文斌工作室 - 官方網站</title>
+    <!-- 引入 Tailwind CSS 以確保響應式與現代化排版支援 -->
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
+        /* 保持原有的乾淨卡片式版面與配色設定 */
         body {
             font-family: Arial, "Microsoft JhengHei", sans-serif;
             background-color: #f4f6f9;
@@ -24,10 +27,14 @@
         h1 {
             margin-top: 0;
             color: #007bff;
+            font-size: 2em;
+            font-weight: bold;
+            margin-bottom: 0.67em;
         }
         p {
             font-size: 1.08em;
             line-height: 1.65;
+            margin-bottom: 1em;
         }
         .btn-download {
             display: inline-block;
@@ -58,17 +65,26 @@
             font-size: 0.9em;
             color: #777;
         }
+        .footer p {
+            margin-bottom: 0;
+            font-size: 1em;
+        }
     </style>
 </head>
 <body>
+    <!-- 主要內容卡片容器 -->
     <div class="container">
         <h1>呂文斌工作室</h1>
         <p>歡迎來到呂文斌工作室官方網站！</p>
         <p>提供實用的 Android 工具與應用程式下載，免連傳輸線、操作直覺，方便日常管理與分享檔案。</p>
 
+        <!-- APK 下載按鈕 -->
         <a href="app-debug.apk" download="app-debug.apk" class="btn-download">📥 立即下載 app-debug.apk</a>
-        <p class="file-hint">適用平台：Android ｜ 檔案名稱：debug.apk</p>
+        
+        <!-- 檔案平台與名稱提示 -->
+        <p class="file-hint">適用平台：Android ｜ 檔案名稱：app-debug.apk</p>
 
+        <!-- 頁尾版權聲明 -->
         <div class="footer">
             <p>© 呂文斌工作室 - 版權所有</p>
         </div>

@@ -4,90 +4,102 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>呂文斌工作室 - 官方網站</title>
-    <!-- 引入 Tailwind CSS 以確保響應式與現代化排版支援 -->
+    <!-- 引入 Google Fonts 讓中文字體更清晰美觀 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- 引入 Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        /* 保持原有的乾淨卡片式版面與配色設定 */
-        body {
-            font-family: Arial, "Microsoft JhengHei", sans-serif;
-            background-color: #f4f6f9;
-            margin: 0;
-            padding: 20px;
-            text-align: center;
-            color: #333;
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', '"Microsoft JhengHei"', 'Arial', 'sans-serif'],
+                    }
+                }
+            }
         }
-        .container {
-            max-width: 600px;
-            margin: 40px auto;
-            background: #ffffff;
-            padding: 36px 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            margin-top: 0;
-            color: #007bff;
-            font-size: 2em;
-            font-weight: bold;
-            margin-bottom: 0.67em;
-        }
-        p {
-            font-size: 1.08em;
-            line-height: 1.65;
-            margin-bottom: 1em;
-        }
-        .btn-download {
-            display: inline-block;
-            background-color: #28a745;
-            color: #ffffff;
-            padding: 14px 28px;
-            text-decoration: none;
-            font-size: 1.15em;
-            font-weight: bold;
-            border-radius: 8px;
-            margin-top: 20px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: background-color 0.2s ease, transform 0.2s ease;
-        }
-        .btn-download:hover {
-            background-color: #218838;
-            transform: translateY(-1px);
-        }
-        .file-hint {
-            margin-top: 10px;
-            font-size: 0.9em;
-            color: #666;
-        }
-        .footer {
-            margin-top: 32px;
-            padding-top: 16px;
-            border-top: 1px solid #eee;
-            font-size: 0.9em;
-            color: #777;
-        }
-        .footer p {
-            margin-bottom: 0;
-            font-size: 1em;
-        }
-    </style>
+    </script>
 </head>
-<body>
-    <!-- 主要內容卡片容器 -->
-    <div class="container">
-        <h1>呂文斌工作室</h1>
-        <p>歡迎來到呂文斌工作室官方網站！</p>
-        <p>提供實用的 Android 工具與應用程式下載，免連傳輸線、操作直覺，方便日常管理與分享檔案。</p>
+<body class="bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 min-h-screen flex items-center justify-center p-4 sm:p-6 text-slate-700 font-sans">
 
-        <!-- APK 下載按鈕 -->
-        <a href="app-debug.apk" download="app-debug.apk" class="btn-download">📥 立即下載 app-debug.apk</a>
+    <!-- 主要內容卡片容器 -->
+    <main class="w-full max-w-lg bg-white/95 backdrop-blur-sm rounded-2xl shadow-xl border border-slate-100 overflow-hidden">
         
-        <!-- 檔案平台與名稱提示 -->
-        <p class="file-hint">適用平台：Android ｜ 檔案名稱：app-debug.apk</p>
+        <!-- 頂部品牌視覺區塊 -->
+        <div class="bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-8 text-center text-white">
+            <div class="w-16 h-16 bg-white/20 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-inner backdrop-blur-md">
+                <!-- Android / 工具 圖示 (SVG) -->
+                <svg class="w-9 h-9 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path>
+                </svg>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-wide">呂文斌工作室</h1>
+            <p class="mt-2 text-blue-100 text-sm sm:text-base">官方網站 ｜ Android 實用工具下載</p>
+        </div>
+
+        <!-- 內容區塊 -->
+        <div class="p-6 sm:p-8">
+            <p class="text-center text-slate-600 leading-relaxed text-base">
+                歡迎來到呂文斌工作室官方網站！<br>
+                我們提供實用的 Android 工具與應用程式，免連傳輸線、操作直覺，讓您輕鬆管理與分享日常檔案。
+            </p>
+
+            <!-- 特色標籤 -->
+            <div class="grid grid-cols-3 gap-2 my-6 text-center">
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                    <div class="text-blue-600 text-lg mb-1">⚡</div>
+                    <div class="text-xs font-medium text-slate-700">操作直覺</div>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                    <div class="text-blue-600 text-lg mb-1">📶</div>
+                    <div class="text-xs font-medium text-slate-700">免傳輸線</div>
+                </div>
+                <div class="bg-slate-50 rounded-xl p-3 border border-slate-100">
+                    <div class="text-blue-600 text-lg mb-1">📂</div>
+                    <div class="text-xs font-medium text-slate-700">檔案管理</div>
+                </div>
+            </div>
+
+            <!-- 下載按鈕與資訊區 -->
+            <div class="bg-emerald-50/70 border border-emerald-100 rounded-xl p-5 text-center">
+                <a href="app-debug.apk" download="app-debug.apk" 
+                   class="group inline-flex items-center justify-center w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 active:scale-95 text-white font-bold text-lg px-8 py-3.5 rounded-xl shadow-md hover:shadow-lg transition-all duration-200">
+                    <svg class="w-5 h-5 mr-2 group-hover:translate-y-0.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                    </svg>
+                    立即下載 APK
+                </a>
+                
+                <div class="mt-3 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs text-slate-500">
+                    <span>適用平台：<strong class="text-slate-700">Android</strong></span>
+                    <span class="hidden sm:inline text-slate-300">|</span>
+                    <span>檔案：<strong class="text-slate-700">app-debug.apk</strong></span>
+                </div>
+            </div>
+
+            <!-- 簡短安裝提示 -->
+            <div class="mt-6 bg-slate-50 rounded-xl p-4 text-left border border-slate-100">
+                <h2 class="text-sm font-bold text-slate-700 mb-2 flex items-center">
+                    <svg class="w-4 h-4 mr-1.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                    </svg>
+                    安裝小提醒
+                </h2>
+                <ol class="text-xs text-slate-500 space-y-1.5 list-decimal list-inside leading-relaxed">
+                    <li>點擊上方按鈕下載 <code class="bg-slate-200/70 px-1 py-0.5 rounded text-slate-700">app-debug.apk</code> 檔案。</li>
+                    <li>下載完成後開啟檔案，若系統提示安全警告，請允許「安裝未知來源應用程式」。</li>
+                    <li>依照畫面指示完成安裝即可開始使用。</li>
+                </ol>
+            </div>
+        </div>
 
         <!-- 頁尾版權聲明 -->
-        <div class="footer">
-            <p>© 呂文斌工作室 - 版權所有</p>
-        </div>
-    </div>
+        <footer class="bg-slate-50 border-t border-slate-100 px-6 py-4 text-center">
+            <p class="text-xs text-slate-400">© 2026 呂文斌工作室 - 版權所有</p>
+        </footer>
+    </main>
+
 </body>
 </html>
